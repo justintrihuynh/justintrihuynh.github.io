@@ -1,39 +1,51 @@
 ---
 title: Evolving with Tradition - Supporting a Team
 date: 2026-12-31T10:30:00
-summary: Working with tradition and an open conversation regarding Game Day Plus/Minus Structure
+summary: 'Finding opportunities to evolve within an established program: An open conversation about Game Day Plus/Minus structures.'
 published: false
 ---
 
-# **Introduction** 
+## Introduction
 
-There is no secret: the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again. For someone like myself, this role has been perfect for where I am in my career. There is stability, you're surrounded by coaches who are relatively low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
+There is no secret: the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
 
-So, what happens when you want to add value to something that has been done a certain way for a long time, but you also have ideas for implementing new systems? Let's explore the dilemma facing young sports performance coaches, discuss something I've recently implemented with a Game Day Plus/Minus structure, and open up the conversation with readers.
+For someone like myself, this role has been perfect for where I am in my career. There is stability, you're surrounded by coaches who are relatively low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
 
-##### **Proving Yourself** - _Speaking to the Young Sports Performance Coach_
+So, what happens when you want to add value to something that has been done a certain way for a long time, but you also have ideas for implementing new systems?
 
-It is no secret: every young sports performance coach wants to show that they know it all. Depending on your prior experience, you might have been fortunate enough to be led by incredible mentors, delved into sport science, or learned every programming strategy imaginable. You walk into your first opportunity feeling like you have it all figured out.
+Let's explore a dilemma facing young sports performance coaches, discuss something I've recently implemented with a Game Day Plus/Minus structure, and open up the conversation with readers.
 
-Now, let's paint the picture. You show up to your first role, take responsibility for a team, and sit down with a sport coach to discuss your programming principles. However, they see the weight room as a place where their athletes get crushed by you. Naturally, you want to educate the coach about training and explain why your approach won't leave their athletes sore, but they still aren't convinced.
+## Proving Yourself – Speaking to the Young Sports Performance Coach
 
-You walk away frustrated and decide that you're just going to do whatever you want rather than continuing to have conversations and building a stronger relationship with the sport coach. I made that mistake early in my career, and it got me burned.
+It is no secret: every young sports performance coach wants to show that they know it all. Depending on your prior experience, you might have been fortunate enough to learn from incredible mentors, dive into sport science, or learn every programming strategy imaginable. You walk into your first opportunity feeling like you have it all figured out.
 
-No one cares how much you know until you show how much you actually care!
+Now, let's paint the picture.
+
+You show up to your first role, take responsibility for a team, and sit down with a sport coach to discuss your programming principles. However, they see the weight room as a place where their athletes get crushed by you. Naturally, you want to educate the coach about training and explain why your approach won't leave their athletes sore, but they still aren't convinced.
+
+You walk away frustrated and decide that you're just going to do whatever you want rather than continuing to have conversations and build a stronger relationship with the sport coach.
+
+I made that mistake early in my career, and it got me burned.
+
+**No one cares how much you know until you show how much you actually care!**
 
 For me personally, it's important to remember that I am part of a **SUPPORT STAFF**. If you want to provide value, drop your ego, listen to what the people within the program have to say, and make decisions that benefit the program you **GET TO SERVE**.
 
-No one cares whether you understand nuanced force plate metrics, believe Triphasic Training should be applied to everyone, or know how another organization approaches training. Those things might be valuable, but they don't automatically make you a valuable member of the staff. Your ability to listen, build relationships, and understand the needs of the program matters just as much.
+No one cares whether you understand nuanced force plate metrics, believe Triphasic Training should be applied to everyone, or know how another organization approaches training. Those things might be valuable, but they don't automatically make you a valuable member of the staff.
 
-##### **Servant Leadership - The Separator** 
+Your ability to listen, build relationships, and understand the needs of the program matters just as much.
+
+## Servant Leadership – The Separator
 
 So, how do you earn trust?
 
 Remember, we're part of a **SUPPORT STAFF**. To me, that means embracing servant leadership. It's a non-negotiable.
 
-If you get the opportunity to travel with a team, how are you providing value? I'm not talking about simply lifting the team in a hotel gym or leading a recovery session or warm-up. Those are part of the job and should be expected.
+If you get the opportunity to travel with a team, how are you providing value? I'm not talking about simply lifting the team in a hotel gym, leading a recovery session, or running a warm-up. Those are part of the job and should be expected.
 
-I'm talking about the smaller details. Helping load and unload bags on the bus or plane. Being last in line to eat. Showing respect and appreciation to the people providing services along the way. These actions might seem insignificant, but they say a lot about who you are.
+I'm talking about the smaller details.
+
+Helping load and unload bags on the bus or plane. Being last in line to eat. Showing respect and appreciation to the people providing services along the way. These actions might seem insignificant, but they say a lot about who you are.
 
 As coaches, we use our voices to encourage action, but honestly, actions speak louder than words. When you're leading a group of young men and women, they're observing the smallest details of how you carry yourself, especially on the road. And it's not just the student-athletes paying attention. The coaches and other staff members you're traveling with notice those things, too.
 
@@ -41,40 +53,144 @@ I'll spell it out in this final thought: doing your job as a coach is expected. 
 
 Your knowledge, experience, and credentials might get you in the door, but how you treat people and contribute to the program will go a long way toward determining the kind of colleague and coach you become.
 
-**Recent Happenings -** Evolve With Tradition
+## Recent Happenings – Evolve With Tradition
 
-You are probably going into this section wondering: What did all of that have to do with actual sports performance? One of the sports I serve has been successful in the last decade, think 2015-2022 Golden State Warriors recently but even before that a history of championships. This staff has been awfully successful, winning multiple conference championships and earning a bid to the NCAA tournament. When I started working with them, it was clear that it was my job to follow those traditions; the path of least resistance is to do what they ask because that worked previously.  For any other performance coach, I know it would grind their gears, but for me I knew this would pay off down the road. 
+You're probably going into this section wondering: What did all of that have to do with actual sports performance?
 
-If there is anything that I have learned from any sports coach I have worked with is that respect is earned it is not given. Just by doing the little things on road trips and showing that I care, I feel like it is safe to say a good amount of trust has been earned. 
+One of the programs I serve has experienced considerable success over the last decade. Think about the 2015–2022 Golden State Warriors. They had an established identity, a winning culture, and a history of success. The program I currently work with has experienced a similar level of sustained success within its own environment, winning multiple conference championships and earning NCAA tournament appearances.
 
-This year I recognized we were in a stretch of games where we would be lifting one day and doing active recovery another day. For any sports performance coach, this screams detraining, which could have consequential effects further down the road. I realized I needed to come up with a way to get the group back into the weight room so not only are we still maintaining the gains we made in offseason but peak at the right time. Based on force plate data in the previous years, we tended to peak somewhere in the non-conference schedule, hold during the conference schedule, and then see whatever we got in the tank in the championship season. By no means is this a horrific way to approach a season, but the goal is to continue to improve and be at our physical peak in the championship window. 
+When I started working with them, it was clear that my job was to respect and follow those traditions. The path of least resistance would have been to simply do what was asked because, after all, that approach had worked previously.
 
-So what was the solution? I brought up the principle of a modified microdosing approach. We will train at most 4 days a week utilizing a high-low model that has been popularized by Charlie Francis. If you are not familiar with microdosing, the thought was popularized by Cory Schlesinger in the mid 2010's. His thought process was that smaller dosages of training with intensities that matched the day of practice would not only improve strength but allow for improved recovery, further bolstering performance long term. I chose to do a modified version just because I would understand that if I try to lift this team on game day it would be an immediate no. Fortunately, when I brought up the idea of a modified approach to the coaching staff they were open to trying it. Again, it is not because I knew the science behind a training methodology that won them over, it was because I have built trust slowly. 
+For some performance coaches, that might be difficult to accept. You come into a new environment with ideas, philosophies, and strategies you want to implement. But for me, I understood that earning trust first would pay off down the road.
 
-That being said, not all great ideas come to fruition. The hardest part about this methodology is that there are mandatory off days for the NCAA means that I cannot make someone come into lift. I quickly found that I would have two to four days where I can get good quality training. 
+If there's one thing I've learned from the sport coaches I've worked with, it's that respect is earned, not given. By taking care of the little things on road trips and showing that I genuinely care about the program, I feel like a good amount of trust has been established.
 
-Wait aren't you going backwards? 
+### Identifying the Opportunity
 
-I agree but instead of two hours being allocated to me and in previous years and maybe an hour at most being used I can maximize those two hours. So here is a compromise that I have made within this model. That is to adhere to two non-negotiables: use a Game Day Plus/Minus structure, take high-low into account and utilize a tier system as a guide. 
+This year, I recognized that we were entering a stretch of games where we would lift one day and perform active recovery the next. From a performance standpoint, I was concerned about whether we were providing enough consistent training stimulus to maintain the qualities developed during the offseason, let alone continue improving throughout the season.
 
-In years past, the thought about training consecutive days, let alone the day before a game was a big no. Yes, delayed onset muscle soreness does occur within the first 24-48 hours of training. But the true magic of navigating this is how you implement volumes and intensities. 
+I realized I needed to find a way to get the group back into the weight room with more consistency. The goal wasn't simply to maintain the gains we made during the offseason. It was to continue developing our athletes and put ourselves in a position to be physically prepared for the championship portion of the season.
 
-For Game Day -3 (GD-3), I am going to look at prioritizing the most fatiguing movements so they are the furthest from competition. That list would be:
+Looking back at previous years of force plate data, we tended to see our best performances somewhere during the non-conference schedule, maintain those levels throughout conference play, and then see what we had left in the tank during the championship season.
 
--Heavy Olympic Lifts: Catching Heavy Cleans
+By no means is that a horrific way to approach a season. There are a lot of variables that influence performance, and force plate metrics don't tell the entire story. However, the goal should be to continue developing throughout the season rather than simply hoping the work we did during the offseason carries us through March.
 
--Absolute Strength: Full ROM Heavy Squats, Split Squats or Deadlift Variations)
+### Finding a Solution – Modified Microdosing
 
--Eccentric Hamstring Loading: RDL variations, SL knee-dominant hamstring, GHR
+So, what was the solution?
 
--Demanding Potentiation: High Eccentric RFD/Braking Forces \~Depth Drops, Forward Bounding Variations, Vertical/Broad Jumps
+I brought up the idea of implementing a modified microdosing approach.
 
-For Game Day -2 (GD-2) I want to use movements that are Secondary Strength (accelerative/strength-speed dominant), larger upper movements or prime the body with quick contacts that supplement the landing.
+The general idea behind microdosing is to distribute smaller training exposures throughout the week rather than relying on fewer, larger training sessions. By manipulating volume and intensity, we can continue exposing athletes to important training qualities while being mindful of the demands of practice and competition.
 
--Olympic Movements: Clean Pulls/Complexes, Fast Snatches, Push Press or Jerk Variations
+I also wanted to incorporate principles of a high-low model, popularized in track and field by Charlie Francis. The idea is to organize training stress so that higher-intensity activities are grouped together while lower-intensity activities allow for recovery between demanding exposures.
 
--Secondary Strength: Pin Squat, Pin Split Squat or BB Hip Bridge from 65-80%
+These are two different concepts, but I felt they could complement one another within our environment.
 
--Larger Upper Body Movements: 
+My initial thought was to train up to four days per week, adjusting the training stimulus based on where we were in relation to competition and the demands of practice.
 
-**Open to Ideas**
+I also knew that if I walked into the office and suggested lifting the team on game day, that conversation would be over before it started. So, I needed to find a compromise that respected the coaching staff's expectations while still allowing us to accomplish what we wanted in the weight room.
+
+Fortunately, when I brought the idea to the coaching staff, they were open to trying it.
+
+Again, it wasn't necessarily because I knew the science behind a training methodology that won them over. It was because I had taken the time to build trust.
+
+### Working Within the Constraints
+
+That being said, not every great idea comes to fruition exactly how you envision it.
+
+One of the biggest challenges with this approach is working around NCAA-mandated days off. I can't simply ask athletes to come into the weight room on a day when they're required to be off.
+
+I quickly realized that, depending on the competition schedule, I would have anywhere from two to four opportunities to get quality training exposures.
+
+Wait, aren't you going backwards?
+
+I agree. But here's where I started looking at things differently.
+
+Rather than focusing on how many days I wanted to get the team into the weight room, I wanted to maximize the time that was actually available to me.
+
+In previous years, we might have had two hours allocated to training, but only used a portion of that time. I saw an opportunity to be more intentional with those available hours, prioritize the qualities we wanted to develop, and make each training exposure count.
+
+So, here is the compromise I've made within this model.
+
+I've established three non-negotiables:
+
+1. **Game Day Plus/Minus Structure:** Organize training around the competition schedule.
+2. **High-Low Considerations:** Account for the intensity and cumulative demands of training and practice.
+3. **Tier System:** Prioritize the most important movements and qualities while using secondary and accessory exercises to supplement the primary objective of the day.
+
+The goal isn't to force a particular training methodology into the program. It's to use these principles as a framework for making better decisions with the opportunities we have.
+
+### Game Day Plus/Minus – Organizing the Training Week
+
+In years past, the thought of training on consecutive days, let alone the day before a game, was a big no.
+
+But I think we sometimes get too caught up in the idea that consecutive training days are inherently problematic.
+
+Delayed onset muscle soreness can occur following demanding training sessions, but the actual training response depends on several factors, including exercise selection, training volume, intensity, and the athlete's training history.
+
+The real question isn't necessarily whether we can train on consecutive days. It's whether we're managing the training demands appropriately.
+
+That's where the Game Day Plus/Minus structure comes into play.
+
+#### Game Day -3 (GD-3): Primary Training Exposure
+
+For GD-3, I'm looking to prioritize the most demanding movements and training exposures. These are generally the movements that require more recovery and create greater residual fatigue.
+
+My priorities include:
+
+**Olympic Lifts**
+
+- Heavy catching variations, such as cleans.
+
+**Absolute Strength**
+
+- Full-ROM heavy squats.
+- Split squat variations.
+- Deadlift variations.
+
+**Eccentric Hamstring Loading**
+
+- RDL variations.
+- Single-leg knee-dominant hamstring variations.
+- Glute-ham raises.
+
+**High-Intensity Plyometrics and Landing Demands**
+
+- Depth drops.
+- Forward bounding variations.
+- Vertical jumps.
+- Broad jumps.
+
+The idea is to get our most demanding work done furthest away from competition. This gives us more time to recover while still allowing us to prioritize the qualities we want to develop.
+
+Of course, exercise selection and volume still matter. A high-volume session of any of these movements can create more fatigue than intended, so the goal isn't to simply check every box.
+
+#### Game Day -2 (GD-2): Secondary Training Exposure
+
+For GD-2, I want to shift the emphasis toward secondary strength, accelerative qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
+
+My priorities include:
+
+**Olympic Movements**
+
+- Clean pulls.
+- Olympic lift complexes.
+- Faster snatch variations.
+- Push press or jerk variations.
+
+**Secondary Strength**
+
+- Pin squats.
+- Pin split squats.
+- Barbell hip bridges.
+
+Generally, I'm looking at loading these movements in the 65–80% range, depending on the exercise, athlete, and intended training stimulus.
+
+**Larger Upper-Body Movements**
+
+- Larger upper-body movements that can be performed without creating excessive fatigue.
+
+The emphasis here is on maintaining a meaningful training stimulus while being more selective with the exercises and volumes we prescribe.
+
+I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
