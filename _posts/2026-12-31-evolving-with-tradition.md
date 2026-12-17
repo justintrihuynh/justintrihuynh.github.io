@@ -1,5 +1,5 @@
 ---
-title: Evolving with Tradition
+title: Evolving with Tradition - Supporting a Team
 date: 2026-12-31T10:30:00
 summary: Working with tradition and an open conversation regarding Game Day Plus/Minus Structure
 published: false
