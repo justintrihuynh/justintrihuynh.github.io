@@ -51,4 +51,30 @@ This year I recognized we were in a stretch of games where we would be lifting o
 
 So what was the solution? I brought up the principle of a modified microdosing approach. We will train at most 4 days a week utilizing a high-low model that has been popularized by Charlie Francis. If you are not familiar with microdosing, the thought was popularized by Cory Schlesinger in the mid 2010's. His thought process was that smaller dosages of training with intensities that matched the day of practice would not only improve strength but allow for improved recovery, further bolstering performance long term. I chose to do a modified version just because I would understand that if I try to lift this team on game day it would be an immediate no. Fortunately, when I brought up the idea of a modified approach to the coaching staff they were open to trying it. Again, it is not because I knew the science behind a training methodology that won them over, it was because I have built trust slowly. 
 
+That being said, not all great ideas come to fruition. The hardest part about this methodology is that there are mandatory off days for the NCAA means that I cannot make someone come into lift. I quickly found that I would have two to four days where I can get good quality training. 
+
+Wait aren't you going backwards? 
+
+I agree but instead of two hours being allocated to me and in previous years and maybe an hour at most being used I can maximize those two hours. So here is a compromise that I have made within this model. That is to adhere to two non-negotiables: use a Game Day Plus/Minus structure, take high-low into account and utilize a tier system as a guide. 
+
+In years past, the thought about training consecutive days, let alone the day before a game was a big no. Yes, delayed onset muscle soreness does occur within the first 24-48 hours of training. But the true magic of navigating this is how you implement volumes and intensities. 
+
+For Game Day -3 (GD-3), I am going to look at prioritizing the most fatiguing movements so they are the furthest from competition. That list would be:
+
+-Heavy Olympic Lifts: Catching Heavy Cleans
+
+-Absolute Strength: Full ROM Heavy Squats, Split Squats or Deadlift Variations)
+
+-Eccentric Hamstring Loading: RDL variations, SL knee-dominant hamstring, GHR
+
+-Demanding Potentiation: High Eccentric RFD/Braking Forces \~Depth Drops, Forward Bounding Variations, Vertical/Broad Jumps
+
+For Game Day -2 (GD-2) I want to use movements that are Secondary Strength (accelerative/strength-speed dominant), larger upper movements or prime the body with quick contacts that supplement the landing.
+
+-Olympic Movements: Clean Pulls/Complexes, Fast Snatches, Push Press or Jerk Variations
+
+-Secondary Strength: Pin Squat, Pin Split Squat or BB Hip Bridge from 65-80%
+
+-Larger Upper Body Movements: 
+
 **Open to Ideas**
