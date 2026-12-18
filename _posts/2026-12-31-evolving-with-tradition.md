@@ -117,7 +117,7 @@ I've established three non-negotiables:
 
 1. **Game Day Plus/Minus Structure:** Organize training around the competition schedule.
 2. **High-Low Considerations:** Account for the intensity and cumulative demands of training and practice.
-3. **Tier System:** Prioritize the most important movements and qualities while using secondary and accessory exercises to supplement the primary objective of the day.
+3. **Tier System:** Prioritize the most important movements and qualities while using secondary and accessory exercises to supplement the primary objective of the day. 
 
 The goal isn't to force a particular training methodology into the program. It's to use these principles as a framework for making better decisions with the opportunities we have.
 
@@ -177,7 +177,8 @@ My priorities include:
 - Clean pulls.
 - Olympic lift complexes.
 - Faster snatch variations.
-- Push press or jerk variations.
+- Push press or jerk variations
+- Trap Bar Jump Variations
 
 **Secondary Strength**
 
@@ -189,8 +190,37 @@ Generally, I'm looking at loading these movements in the 65–80% range, dependi
 
 **Larger Upper-Body Movements**
 
-- Larger upper-body movements that can be performed without creating excessive fatigue.
+- Larger upper-body movements that can be performed without creating excessive fatigue i.e. DB Bench Press Variations
+- Chin-ups or Pullups 
 
 The emphasis here is on maintaining a meaningful training stimulus while being more selective with the exercises and volumes we prescribe.
 
 I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
+
+#### Game Day -1 (GD-1): Auxiliary and Recovery
+
+For GD-1, it will be a low-intensity day across the board. I'll often value Medicine Ball Throw variations if I can't get a primer stimulus, Upper Body Pulling, single-joint exercises, and mobility.
+
+My priorities include:
+
+**Medicine Ball Throw Variations**
+
+- Slam Variations
+- Scoop Tosses
+- Rotational Punches
+- Overhead Tosses 
+
+**Upper Body Pulling (Anything Horizontal)**
+
+- TRX Rows
+- Cable Rows
+- DB Rows (Chest Supported, 2 Pt., 3 Pt. etc.)
+
+**Single Joint Exercises**
+
+- Ankle Stability
+- Balance
+- Rotator Cuff or Scap Focused
+- Glute Medius 
+
+**Mobility**
