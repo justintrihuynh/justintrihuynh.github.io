@@ -221,6 +221,15 @@ My priorities include:
 - Ankle Stability
 - Balance
 - Rotator Cuff or Scap Focused
-- Glute Medius 
+- Hip Stability Work 
 
 **Mobility**
+
+- Hip (90-90 variations, Pigeon, Hip Flexor)
+- Hamstring Flexibility
+- Shoulder (T-Spine, Lats, Scap)
+- Ankle
+
+I want each athlete to walk out feeling like they are more refreshed from the prior days.  Movement is medicine, the goal is not to grill someone after training and practicing 2-3 consecutive days in a row. Each daily progression should build off one another.
+
+#### Game Day +1 (GD+1): Recovery
