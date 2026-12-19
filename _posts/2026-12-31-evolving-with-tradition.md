@@ -59,7 +59,7 @@ You're probably going into this section wondering: What did all of that have to 
 
 One of the programs I serve has experienced considerable success over the last decade. Think about the 2015–2022 Golden State Warriors. They had an established identity, a winning culture, and a history of success. The program I currently work with has experienced a similar level of sustained success within its own environment, winning multiple conference championships and earning NCAA tournament appearances.
 
-When I started working with them, it was clear that my job was to respect and follow those traditions. The path of least resistance would have been to simply do what was asked because, after all, that approach had worked previously.
+When I started working with them, it was clear that my job was to respect and follow those traditions. The path of least resistance is to simply do what was asked because, after all, that approach had worked previously.
 
 For some performance coaches, that might be difficult to accept. You come into a new environment with ideas, philosophies, and strategies you want to implement. But for me, I understood that earning trust first would pay off down the road.
 
@@ -168,7 +168,7 @@ Of course, exercise selection and volume still matter. A high-volume session of 
 
 #### Game Day -2 (GD-2): Secondary Training Exposure
 
-For GD-2, I want to shift the emphasis toward secondary strength, accelerative qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
+For GD-2, I want to shift the emphasis toward secondary strength, accelerative -strength or strength speed qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
 
 My priorities include:
 
@@ -197,18 +197,18 @@ The emphasis here is on maintaining a meaningful training stimulus while being m
 
 I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
 
-#### Game Day -1 (GD-1): Auxiliary and Recovery
+#### Game Day -1 (GD-1): Auxiliary 
 
-For GD-1, it will be a low-intensity day across the board. I'll often value Medicine Ball Throw variations if I can't get a primer stimulus, Upper Body Pulling, single-joint exercises, and mobility.
+For GD-1, it will be a low-intensity day across the board. I'll often value Speed -Strength/Absolute Speed Movements, Upper Body Pulling, single-joint exercises, and mobility.
 
 My priorities include:
 
-**Medicine Ball Throw Variations**
+**Speed-Strength/Absolute Speed Variations**
 
-- Slam Variations
-- Scoop Tosses
-- Rotational Punches
-- Overhead Tosses 
+- Medicine Ball Throw Variations (Slams, Scoop Tosses, Rotational Punches, Overhead Tosses) 
+- DB Snatch
+- DB or Landmine Push Press
+- DB or Landmine Split Jerks 
 
 **Upper Body Pulling (Anything Horizontal)**
 
@@ -230,6 +230,42 @@ My priorities include:
 - Shoulder (T-Spine, Lats, Scap)
 - Ankle
 
-I want each athlete to walk out feeling like they are more refreshed from the prior days.  Movement is medicine, the goal is not to grill someone after training and practicing 2-3 consecutive days in a row. Each daily progression should build off one another.
+I want each athlete to walk out feeling like they are more refreshed from the prior days.  Movement is medicine; the goal is not to grill someone after training and practicing 2-3 consecutive days in a row. Each daily progression should build off the others.
 
-#### Game Day +1 (GD+1): Recovery
+#### Game Day +1 (GD+1): Stability and Recovery
+
+Due to the constraints of our schedule, we might have to lift and practice the day after a game and prepare for a game in one to two days. For an athlete who played medium to high minutes, coming into the weight room for a high-intensity training day probably does not feel great. They have been exposed to a warm-up that is directed towards basketball, a high load consisting of accelerations, decelerations, jumps, and contact, and have gone through a high amount of emotional stress. Game Day +1 (GD+1) is meant to be a stability and recovery day. I don't want to put more load on an athlete; instead, I want to help aid in the recovery process. You will see a lot of yielding isometrics (anywhere from 20-:45), mobility (similar to GD-1) or static work. 
+
+**Isometrics** 
+
+- Split Squats
+- Spanish Squats
+- Hip Bridges (Elevated, Feet Elevated, On the Ground)
+- Hyperextension
+- TRX Row
+- Core (Anti-Extension, Anti-Lateral Flexion, Anti-Rotation)
+
+**Mobility**
+
+- Similar to what was mentioned on GD-1
+- Hurdle Series
+- Foot Walking Series
+- Mobility Circuits
+
+**Static Work**
+
+- Foam Roll or Lacrosse Ball
+- Static Stretching or Band Distraction Work
+- Yoga
+
+Again, I don't want to make a starter who played 30 minutes feel like they are going to get buried by another high day. The yielding isometrics have an analgesic effect that can reduce pain while also strengthening joints and tendons at a relatively low cost. The mobility and static work can help an athlete become more parasympathetic. 
+
+### Conclusion - Opening Up the Discussion
+
+I will not say, this model is on point by any means, it has a ton of glaring gaps. I do not reflect my training with my coach's practice intensity. We don't have a GPS system currently and he needs to write a plan that works for him. Based on my coaching eye, if we go a high day before the night before a game I will go a lower intensity day. 
+
+The amount I have in a session needs to be simplified. I currently have a bad habit of trying to get a strength, core, mobility and prehab in one block which has confused the athletes a bit so their ability to execute gets stretched. That is completely on me as a coach to put them in the best situation possible. 
+
+That being said, feel free to email or message me with your ideas. How can I make this a more refined system so it can enhance the future of this program? What are some coaching points that can get more buy-in? 
+
+I want to take a second to thank a few individuals for giving me the foundation of this model. First off, I definitely want to thank Michael Griffin for drilling the foundation of a high - low model into me during my internship at Santa Clara. It is something that I consistently utilize, which has also been navigating system for my own program design for everyone. During my time at Stanford, Andrea Hayden found ways to monitor athletes without any sports science technology, she just used feedback from the athlete (getting a thumbs up or exchanging a handshake). I have leaned on that a ton as of late. She also introduced me to the Quadrant System by Daniel Bove which allowed me to refine the GD +/- structure and bingo book the training I administer. Lastly, Allison Papunfusss-Lohmeir for also teaching me about GD +/- structure and being a phone call a way when I am uncertain in my thought process.
