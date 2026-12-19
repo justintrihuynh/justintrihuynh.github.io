@@ -117,7 +117,7 @@ I've established three non-negotiables:
 
 1. **Game Day Plus/Minus Structure:** Organize training around the competition schedule.
 2. **High-Low Considerations:** Account for the intensity and cumulative demands of training and practice.
-3. **Tier System:** Prioritize the most important movements and qualities while using secondary and accessory exercises to supplement the primary objective of the day. 
+3. **Tier System:** Prioritize the most important movements and qualities while using secondary and accessory exercises to supplement the primary objective of the day.
 
 The goal isn't to force a particular training methodology into the program. It's to use these principles as a framework for making better decisions with the opportunities we have.
 
@@ -168,7 +168,7 @@ Of course, exercise selection and volume still matter. A high-volume session of 
 
 #### Game Day -2 (GD-2): Secondary Training Exposure
 
-For GD-2, I want to shift the emphasis toward secondary strength, accelerative -strength or strength speed qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
+For GD-2, I want to shift the emphasis toward secondary strength, accelerative-strength or strength-speed qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
 
 My priorities include:
 
@@ -177,8 +177,8 @@ My priorities include:
 - Clean pulls.
 - Olympic lift complexes.
 - Faster snatch variations.
-- Push press or jerk variations
-- Trap Bar Jump Variations
+- Push press or jerk variations.
+- Trap bar jump variations.
 
 **Secondary Strength**
 
@@ -190,82 +190,112 @@ Generally, I'm looking at loading these movements in the 65–80% range, dependi
 
 **Larger Upper-Body Movements**
 
-- Larger upper-body movements that can be performed without creating excessive fatigue i.e. DB Bench Press Variations
-- Chin-ups or Pullups 
+- DB bench press variations.
+- Chin-ups or pull-ups.
 
 The emphasis here is on maintaining a meaningful training stimulus while being more selective with the exercises and volumes we prescribe.
 
 I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
 
-#### Game Day -1 (GD-1): Auxiliary 
+#### Game Day -1 (GD-1): Primer and Auxiliary Work
 
-For GD-1, it will be a low-intensity day across the board. I'll often value Speed -Strength/Absolute Speed Movements, Upper Body Pulling, single-joint exercises, and mobility.
+For GD-1, the goal is to keep the overall training demand low while giving athletes an opportunity to move with intent. I'll often prioritize speed-strength or absolute-speed movements, upper-body pulling, single-joint exercises, and mobility.
 
 My priorities include:
 
-**Speed-Strength/Absolute Speed Variations**
+**Speed-Strength / Absolute-Speed Variations**
 
-- Medicine Ball Throw Variations (Slams, Scoop Tosses, Rotational Punches, Overhead Tosses) 
-- DB Snatch
-- DB or Landmine Push Press
-- DB or Landmine Split Jerks 
+- Medicine ball throw variations (slams, scoop tosses, rotational punches, overhead tosses).
+- DB snatch.
+- DB or landmine push press.
+- DB or landmine split jerks.
 
-**Upper Body Pulling (Anything Horizontal)**
+**Upper-Body Pulling**
 
-- TRX Rows
-- Cable Rows
-- DB Rows (Chest Supported, 2 Pt., 3 Pt. etc.)
+- TRX rows.
+- Cable rows.
+- DB rows (chest supported, two-point, three-point, etc.).
 
-**Single Joint Exercises**
+**Single-Joint Exercises**
 
-- Ankle Stability
-- Balance
-- Rotator Cuff or Scap Focused
-- Hip Stability Work 
+- Ankle stability.
+- Balance.
+- Rotator cuff or scapular-focused exercises.
+- Hip stability work.
 
 **Mobility**
 
-- Hip (90-90 variations, Pigeon, Hip Flexor)
-- Hamstring Flexibility
-- Shoulder (T-Spine, Lats, Scap)
-- Ankle
+- Hip (90-90 variations, pigeon, hip flexor).
+- Hamstring flexibility.
+- Shoulder (T-spine, lats, scapula).
+- Ankle.
 
-I want each athlete to walk out feeling like they are more refreshed from the prior days.  Movement is medicine; the goal is not to grill someone after training and practicing 2-3 consecutive days in a row. Each daily progression should build off the others.
+I want each athlete to walk out feeling like they are more refreshed than when they walked in. Movement is medicine; the goal is not to grill someone after they've trained and practiced two or three consecutive days in a row.
+
+Each daily progression should build off the others. The goal is to provide a small exposure to the qualities we want without creating additional fatigue heading into competition.
 
 #### Game Day +1 (GD+1): Stability and Recovery
 
-Due to the constraints of our schedule, we might have to lift and practice the day after a game and prepare for a game in one to two days. For an athlete who played medium to high minutes, coming into the weight room for a high-intensity training day probably does not feel great. They have been exposed to a warm-up that is directed towards basketball, a high load consisting of accelerations, decelerations, jumps, and contact, and have gone through a high amount of emotional stress. Game Day +1 (GD+1) is meant to be a stability and recovery day. I don't want to put more load on an athlete; instead, I want to help aid in the recovery process. You will see a lot of yielding isometrics (anywhere from 20-:45), mobility (similar to GD-1) or static work. 
+Due to the constraints of our schedule, we might have to lift and practice the day after a game and prepare for another game in one to two days.
 
-**Isometrics** 
+For an athlete who played medium to high minutes, coming into the weight room for a high-intensity training day probably does not feel great. They have been exposed to a basketball-specific warm-up, a high load of accelerations, decelerations, jumps, and contact, and a considerable amount of emotional stress.
 
-- Split Squats
-- Spanish Squats
-- Hip Bridges (Elevated, Feet Elevated, On the Ground)
-- Hyperextension
-- TRX Row
-- Core (Anti-Extension, Anti-Lateral Flexion, Anti-Rotation)
+Game Day +1 (GD+1) is meant to be a stability and recovery day. I don't want to add another demanding training stimulus; instead, I want to support the recovery process.
+
+You'll see a lot of yielding isometrics (anywhere from 20–45 seconds), mobility work similar to GD-1, and static exercises.
+
+**Isometrics**
+
+- Split squats.
+- Spanish squats.
+- Hip bridges (elevated, feet elevated, or on the ground).
+- Hyperextensions.
+- TRX rows.
+- Core (anti-extension, anti-lateral flexion, anti-rotation).
 
 **Mobility**
 
-- Similar to what was mentioned on GD-1
-- Hurdle Series
-- Foot Walking Series
-- Mobility Circuits
+- Similar to what was mentioned on GD-1.
+- Hurdle series.
+- Foot-walking series.
+- Mobility circuits.
 
 **Static Work**
 
-- Foam Roll or Lacrosse Ball
-- Static Stretching or Band Distraction Work
-- Yoga
+- Foam rolling or lacrosse ball.
+- Static stretching or band distraction work.
+- Yoga.
 
-Again, I don't want to make a starter who played 30 minutes feel like they are going to get buried by another high day. The yielding isometrics have an analgesic effect that can reduce pain while also strengthening joints and tendons at a relatively low cost. The mobility and static work can help an athlete become more parasympathetic. 
+Again, I don't want to make a starter who played 30 minutes feel like they are going to get buried by another high day.
 
-### Conclusion - Opening Up the Discussion
+Yielding isometrics can provide an analgesic effect for some athletes, temporarily reducing pain sensitivity while still allowing them to perform muscular work. The mobility and static work are intended to provide a lower-demand opportunity to move, relax, and feel better before returning to more demanding training.
 
-I will not say, this model is on point by any means, it has a ton of glaring gaps. I do not reflect my training with my coach's practice intensity. We don't have a GPS system currently and he needs to write a plan that works for him. Based on my coaching eye, if we go a high day before the night before a game I will go a lower intensity day. 
+Ultimately, the session should reflect the athlete's individual exposure and readiness. Someone who played limited minutes may need a different training stimulus than someone who logged 30-plus minutes.
 
-The amount I have in a session needs to be simplified. I currently have a bad habit of trying to get a strength, core, mobility and prehab in one block which has confused the athletes a bit so their ability to execute gets stretched. That is completely on me as a coach to put them in the best situation possible. 
+### Conclusion – Opening Up the Discussion
 
-That being said, feel free to email or message me with your ideas. How can I make this a more refined system so it can enhance the future of this program? What are some coaching points that can get more buy-in? 
+I won't say this model is on point by any means. It still has plenty of gaps.
 
-I want to take a second to thank a few individuals for giving me the foundation of this model. First off, I definitely want to thank Michael Griffin for drilling the foundation of a high - low model into me during my internship at Santa Clara. It is something that I consistently utilize, which has also been navigating system for my own program design for everyone. During my time at Stanford, Andrea Hayden found ways to monitor athletes without any sports science technology, she just used feedback from the athlete (getting a thumbs up or exchanging a handshake). I have leaned on that a ton as of late. She also introduced me to the Quadrant System by Daniel Bove which allowed me to refine the GD +/- structure and bingo book the training I administer. Lastly, Allison Papunfusss-Lohmeir for also teaching me about GD +/- structure and being a phone call a way when I am uncertain in my thought process.
+For starters, I'm not directly accounting for practice intensity. We don't currently have a GPS system, and the sport coach needs to write a practice plan that works for his team. Based on my coaching eye and the information available to me, if we have a high-demand day leading into the night before a game, I'll look to make the next training exposure lower in intensity.
+
+Another area I need to improve is simplifying what I put into each session.
+
+I currently have a bad habit of trying to fit strength, core, mobility, and prehab into one block. This has confused the athletes at times and stretched their ability to execute the session effectively. That's completely on me as a coach. My job is to put them in the best situation possible, and that means making the training priorities clear rather than trying to accomplish everything at once.
+
+I also recognize that this model needs to continue evolving. Athlete feedback, observations from practice, and the demands of competition all need to influence how I adjust the training week. The structure gives me a framework, but it shouldn't prevent me from making changes when the situation calls for them.
+
+That being said, feel free to email or message me with your ideas. How can I make this a more refined system so it can enhance the future of this program? What are some coaching points that can help get more buy-in?
+
+I want to take a second to thank a few individuals who helped give me the foundation for this model.
+
+First, I definitely want to thank Michael Griffin for drilling the foundation of a high-low model into me during my internship at Santa Clara. It's something I consistently utilize and has become a guiding principle in how I approach program design.
+
+During my time at Stanford, Andrea Hayden found ways to monitor athletes without any sports science technology. She relied on athlete feedback, whether that meant getting a thumbs-up or exchanging a handshake. I've leaned on that approach a ton as of late. She also introduced me to the Quadrant System by Daniel Bove, which helped me refine my GD +/- structure and better organize the training I administer.
+
+Lastly, I'd like to thank Allison Papunfusss-Lohmeir for teaching me about the GD +/- structure and being a phone call away whenever I'm uncertain about my thought process.
+
+I'm fortunate to have learned from people who have been willing to share their experiences and challenge the way I think. This model is a reflection of those conversations, along with my own experiences working within the environment I currently serve.
+
+I'm certainly not finished refining it, and that's part of the fun.
+
+Let's keep the conversation going.
