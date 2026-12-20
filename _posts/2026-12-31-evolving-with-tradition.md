@@ -206,9 +206,9 @@ My priorities include:
 **Speed-Strength / Absolute-Speed Variations**
 
 - Medicine ball throw variations (slams, scoop tosses, rotational punches, overhead tosses)
-- DB snatch
-- DB or landmine push press
-- DB or landmine split jerks
+- DB snatch (2-3 reps)
+- DB or landmine push press (2-3 reps)
+- DB or landmine split jerks (2-3 reps)
 
 **Upper-Body Pulling**
 
