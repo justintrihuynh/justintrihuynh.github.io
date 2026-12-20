@@ -9,7 +9,7 @@ published: false
 
 I will be the first to say it, I am fortunate that the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
 
-For someone like myself, this role has been perfect for where I am in my career. There is stability, you're surrounded by coaches who are relatively low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
+For someone like myself, this role has been perfect for where I am in my career. There is stability, you're surrounded by coaches who are low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
 
 So, what happens when you want to add value to something that has been done a certain way for a long time, but you also have ideas for implementing new systems?
 
