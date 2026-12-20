@@ -5,7 +5,7 @@ summary: 'Finding opportunities to evolve within an established program: An open
 published: false
 ---
 
-## Introduction
+### Introduction
 
 I will be the first to say it, I am fortunate that the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
 
@@ -15,7 +15,7 @@ So, what happens when you want to add value to something that has been done a ce
 
 Let's explore a dilemma facing young sports performance coaches, discuss something I've recently implemented with a Game Day Plus/Minus structure, and open up the conversation with readers.
 
-## Proving Yourself – Speaking to the Young Sports Performance Coach
+### Proving Yourself – Speaking to the Young Sports Performance Coach
 
 It is no secret: every young sports performance coach wants to show that they know it all. Depending on your prior experience, you might have been fortunate enough to learn from incredible mentors, dive into sport science, or learn every programming strategy imaginable. You walk into your first opportunity feeling like you have it all figured out.
 
@@ -35,7 +35,7 @@ No one cares whether you understand nuanced force plate metrics, believe Triphas
 
 Your ability to listen, build relationships, and understand the needs of the program matters just as much.
 
-## Servant Leadership – The Separator
+### Servant Leadership – The Separator
 
 So, how do you earn trust?
 
@@ -53,7 +53,7 @@ I'll spell it out in this final thought: doing your job as a coach is expected. 
 
 Your knowledge, experience, and credentials might get you in the door, but how you treat people and contribute to the program will go a long way toward determining the kind of colleague and coach you become.
 
-## Recent Happenings – Evolve With Tradition
+### Recent Happenings – Evolve With Tradition
 
 You're probably going into this section wondering: What did all of that have to do with actual sports performance?
 
@@ -133,7 +133,7 @@ The real question isn't necessarily whether we can train on consecutive days. It
 
 That's where the Game Day Plus/Minus structure comes into play.
 
-#### Game Day -3 (GD-3): Primary Training Exposure
+###### Game Day -3 (GD-3): Primary Training Exposure
 
 For GD-3, I'm looking to prioritize the most demanding movements and training exposures. These are generally the movements that require more recovery and create greater residual fatigue.
 
@@ -166,7 +166,7 @@ The idea is to get our most demanding work done furthest away from competition. 
 
 Of course, exercise selection and volume still matter. A high-volume session of any of these movements can create more fatigue than intended, so the goal isn't to simply check every box.
 
-#### Game Day -2 (GD-2): Secondary Training Exposure
+##### Game Day -2 (GD-2): Secondary Training Exposure
 
 For GD-2, I want to shift the emphasis toward secondary strength, accelerative-strength or strength-speed qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
 
@@ -197,7 +197,7 @@ The emphasis here is on maintaining a meaningful training stimulus while being m
 
 I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
 
-#### Game Day -1 (GD-1): Primer and Auxiliary Work
+##### Game Day -1 (GD-1): Primer and Auxiliary Work
 
 For GD-1, the goal is to keep the overall training demand low while giving athletes an opportunity to move with intent. I'll often prioritize speed-strength or absolute-speed movements, upper-body pulling, single-joint exercises, and mobility.
 
@@ -234,7 +234,7 @@ I want each athlete to walk out feeling like they are more refreshed than when t
 
 Each daily progression should build off the others. The goal is to provide a small exposure to the qualities we want without creating additional fatigue heading into competition.
 
-#### Game Day +1 (GD+1): Stability and Recovery
+##### Game Day +1 (GD+1): Stability and Recovery
 
 Due to the constraints of our schedule, we might have to lift and practice the day after a game and prepare for another game in one to two days.
 
