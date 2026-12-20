@@ -7,7 +7,7 @@ published: false
 
 ## Introduction
 
-There is no secret: the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
+I will be the first to say it, I am fortunate that the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
 
 For someone like myself, this role has been perfect for where I am in my career. There is stability, you're surrounded by coaches who are relatively low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
 
@@ -292,7 +292,7 @@ First, I definitely want to thank Michael Griffin for drilling the foundation of
 
 During my time at Stanford, Andrea Hayden found ways to monitor athletes without any sports science technology. She relied on athlete feedback, whether that meant getting a thumbs-up or exchanging a handshake. I've leaned on that approach a ton as of late. She also introduced me to the Quadrant System by Daniel Bove, which helped me refine my GD +/- structure and better organize the training I administer.
 
-Lastly, I'd like to thank Allison Papunfusss-Lohmeir for teaching me about the GD +/- structure and being a phone call away whenever I'm uncertain about my thought process.
+Lastly, I'd like to thank Allison Papenfuss-Lohmeier for teaching me about the GD +/- structure and being a phone call away whenever I'm uncertain about my thought process.
 
 I'm fortunate to have learned from people who have been willing to share their experiences and challenge the way I think. This model is a reflection of those conversations, along with my own experiences working within the environment I currently serve.
 
