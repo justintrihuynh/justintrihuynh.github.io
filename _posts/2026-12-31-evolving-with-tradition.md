@@ -5,31 +5,11 @@ summary: 'Finding opportunities to evolve within an established program: An open
 published: false
 ---
 
-##### Introduction
-
-I will be the first to say it, I am fortunate that the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
-
-For someone like myself, this role has been perfect for where I am in my career. There is stability, you're surrounded by coaches who are low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
-
-So, what happens when you want to add value to something that has been done a certain way for a long time, but you also have ideas for implementing new systems?
-
-Let's explore a dilemma facing young sports performance coaches, discuss something I've recently implemented with a Game Day Plus/Minus structure, and open up the conversation with readers.
-
-##### Proving Yourself – Speaking to the Young Sports Performance Coach
-
-It is no secret: every young sports performance coach wants to show that they know it all. Depending on your prior experience, you might have been fortunate enough to learn from incredible mentors, dive into sport science, or learn every programming strategy imaginable. You walk into your first opportunity feeling like you have it all figured out.
-
-Now, let's paint the picture.
-
-You show up to your first role, take responsibility for a team, and sit down with a sport coach to discuss your programming principles. However, they see the weight room as a place where their athletes get crushed by you. Naturally, you want to educate the coach about training and explain why your approach won't leave their athletes sore, but they still aren't convinced.
-
-You walk away frustrated and decide that you're just going to do whatever you want rather than continuing to have conversations and build a stronger relationship with the sport coach.
-
-I made that mistake early in my career, and it got me burned.
+in my career, and it got me burned.
 
 > _No one cares how much you know until you show how much you actually care!_
 
-For me personally, it's important to remember that I am part of a **SUPPORT STAFF**. If you want to provide value, drop your ego, listen to what the people within the program have to say, and make decisions that benefit the program you **GET TO SERVE**.
+For me, it's important to remember that I am part of a **SUPPORT STAFF**. If you want to provide value, drop your ego, listen to the people within the program, and make decisions that benefit the program you **GET TO SERVE**.
 
 No one cares whether you understand nuanced force plate metrics, believe Triphasic Training should be applied to everyone, or know how another organization approaches training. Those things might be valuable, but they don't automatically make you a valuable member of the staff.
 
@@ -59,7 +39,7 @@ You're probably going into this section wondering: What did all of that have to 
 
 One of the programs I serve has experienced considerable success over the last decade. Think about the 2015–2022 Golden State Warriors. They had an established identity, a winning culture, and a history of success. The program I currently work with has experienced a similar level of sustained success within its own environment, winning multiple conference championships and earning NCAA tournament appearances.
 
-When I started working with them, it was clear that my job was to respect and follow those traditions. The path of least resistance is to simply do what was asked because, after all, that approach had worked previously.
+When I started working with them, it was clear that my job was to respect and follow those traditions. The path of least resistance would have been to simply do what was asked because, after all, that approach had worked previously.
 
 For some performance coaches, that might be difficult to accept. You come into a new environment with ideas, philosophies, and strategies you want to implement. But for me, I understood that earning trust first would pay off down the road.
 
@@ -99,7 +79,7 @@ Again, it wasn't necessarily because I knew the science behind a training method
 
 That being said, not every great idea comes to fruition exactly how you envision it.
 
-One of the biggest challenges with this approach is working around NCAA-mandated days off. I can't ask athletes to come into the weight room on a day when they're required to be off; that would be a major violation.  
+One of the biggest challenges with this approach is working around NCAA-mandated days off. I can't ask athletes to come into the weight room on a day when they're required to be off. Scheduling training around those requirements is something I have to be intentional about.
 
 I quickly realized that, depending on the competition schedule, I would have anywhere from two to four opportunities to get quality training exposures.
 
@@ -117,7 +97,9 @@ I've established three non-negotiables:
 
 1. **Game Day Plus/Minus Structure:** Organize training around the competition schedule.
 2. **High-Low Considerations:** Account for the intensity and cumulative demands of training and practice.
-3. **Tier System:** This allows me to select movement qualities for each session. The system often operates in this framework: Total-Lower-Upper, Lower-Upper-Total, and Upper-Total-Lower. 
+3. **Tier System:** Select movement qualities for each session while rotating the emphasis across total-body, lower-body, and upper-body work.
+
+The tier system allows me to distribute training priorities across the available sessions rather than trying to fit everything into every lift. Depending on the schedule, I'll rotate through structures such as Total-Lower-Upper, Lower-Upper-Total, and Upper-Total-Lower.
 
 The goal isn't to force a particular training methodology into the program. It's to use these principles as a framework for making better decisions with the opportunities we have.
 
@@ -139,23 +121,23 @@ For GD-3, I'm looking to prioritize the most demanding movements and training ex
 
 My priorities include:
 
-**Olympic Lifts**
+_Olympic Lifts_
 
 - Heavy catching variations, such as cleans.
 
-**Absolute Strength**
+_Absolute Strength_
 
 - Full-ROM heavy squats
-- Split squat/Lunge variations
+- Split squat and lunge variations
 - Deadlift variations
 
-**Eccentric Hamstring Loading**
+_Eccentric Hamstring Loading_
 
 - RDL variations
-- Single-leg knee-dominant hamstring variations
+- Single-leg hamstring variations
 - Glute-ham raises
 
-**High-Intensity Plyometrics and Landing Demands**
+_High-Intensity Plyometrics and Landing Demands_
 
 - Depth drops
 - Forward bounding variations
@@ -172,15 +154,15 @@ For GD-2, I want to shift the emphasis toward secondary strength, accelerative-s
 
 My priorities include:
 
-**Olympic Movements**
+_Olympic Movements_
 
-- Clean pulls.
+- Clean pulls
 - Olympic lift complexes
 - Faster snatch variations
 - Push press or jerk variations
 - Trap bar jump variations
 
-**Secondary Strength**
+_Secondary Strength_
 
 - Pin squats
 - Pin split squats
@@ -188,14 +170,14 @@ My priorities include:
 
 Generally, I'm looking at loading these movements in the 65–80% range, depending on the exercise, athlete, and intended training stimulus.
 
-**Larger Upper-Body Movements**
+_Larger Upper-Body Movements_
 
-- DB bench press variations.
-- Chin-ups or pull-ups.
+- DB bench press variations
+- Chin-ups or pull-ups
 
 The emphasis here is on maintaining a meaningful training stimulus while being more selective with the exercises and volumes we prescribe.
 
-I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
+I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it. Loading percentages are only one piece of that decision. Exercise selection, volume, intent, and how the athlete responds all need to be considered.
 
 ###### Game Day -1 (GD-1): Primer and Auxiliary Work
 
@@ -203,27 +185,27 @@ For GD-1, the goal is to keep the overall training demand low while giving athle
 
 My priorities include:
 
-**Speed-Strength / Absolute-Speed Variations**
+_Speed-Strength / Absolute-Speed Variations_
 
 - Medicine ball throw variations (slams, scoop tosses, rotational punches, overhead tosses)
-- DB snatch (2-3 reps)
-- DB or landmine push press (2-3 reps)
-- DB or landmine split jerks (2-3 reps)
+- DB snatch (2–3 reps)
+- DB or landmine push press (2–3 reps)
+- DB or landmine split jerks (2–3 reps)
 
-**Upper-Body Pulling**
+_Upper-Body Pulling_
 
 - TRX rows
 - Cable rows
 - DB rows (chest supported, two-point, three-point, etc.)
 
-**Single-Joint Exercises**
+_Single-Joint Exercises_
 
 - Ankle stability
 - Balance
 - Rotator cuff or scapular-focused exercises
 - Hip stability work
 
-**Mobility**
+_Mobility_
 
 - Hip (90-90 variations, pigeon, hip flexor)
 - Hamstring flexibility
@@ -236,15 +218,15 @@ Each daily progression should build off the others. The goal is to provide a sma
 
 ###### Game Day +1 (GD+1): Stability and Recovery
 
-Due to the constraints of our schedule, we might have to lift and practice the day after a game and prepare for another game in one to two days.
+Due to the constraints of our schedule, we might have to lift and practice the day after a game while preparing for another game one to two days later.
 
-For an athlete who played medium to high minutes, coming into the weight room for a high-intensity training day probably does not feel great. They have been exposed to a basketball-specific warm-up, a high load of accelerations, decelerations, jumps, and contact, and a considerable amount of emotional stress.
+For an athlete who played medium to high minutes, coming into the weight room for another high-intensity training day probably does not feel great. They have already been exposed to a basketball-specific warm-up, a high volume of accelerations, decelerations, jumps, and contact, along with considerable emotional stress.
 
-Game Day +1 (GD+1) is meant to be a stability and recovery day. I don't want to add another demanding training stimulus; instead, I want to support the recovery process.
+Game Day +1 (GD+1) is meant to be a stability and recovery day for those athletes. I don't want to add another demanding training stimulus; instead, I want to support the recovery process.
 
 You'll see a lot of yielding isometrics (anywhere from 20–45 seconds), mobility work similar to GD-1, and static exercises.
 
-**Isometrics**
+_Isometrics_
 
 - Split squats
 - Spanish squats
@@ -253,14 +235,14 @@ You'll see a lot of yielding isometrics (anywhere from 20–45 seconds), mobilit
 - TRX rows
 - Core (anti-extension, anti-lateral flexion, anti-rotation)
 
-**Mobility**
+_Mobility_
 
 - Similar to what was mentioned on GD-1
 - Hurdle series
 - Foot-walking series
 - Mobility circuits
 
-**Static Work**
+_Static Work_
 
 - Foam rolling or lacrosse ball
 - Static stretching or band distraction work
@@ -270,13 +252,13 @@ Again, I don't want to make a starter who played 30 minutes feel like they are g
 
 Yielding isometrics can provide an analgesic effect for some athletes, temporarily reducing pain sensitivity while still allowing them to perform muscular work. The mobility and static work are intended to provide a lower-demand opportunity to move, relax, and feel better before returning to more demanding training.
 
-Ultimately, the session should reflect the athlete's individual exposure and readiness. Someone who played limited minutes may need a different training stimulus than someone who logged 30-plus minutes.
+Ultimately, the session should reflect the athlete's individual exposure and readiness. Someone who played limited minutes may need a different training stimulus than someone who logged 30-plus minutes. The calendar provides the structure, but the athlete's actual workload helps determine what they need.
 
 ##### Conclusion – Opening Up the Discussion
 
 I won't say this model is on point by any means. It still has plenty of gaps.
 
-For starters, I'm not directly accounting for practice intensity. We don't currently have a GPS system, and the sport coach needs to write a practice plan that works for his team. Based on my coaching eye and the information available to me, if we have a high-demand day leading into the night before a game, I'll look to make the next training exposure lower in intensity.
+For starters, I'm not directly accounting for practice intensity. We don't currently have a GPS system, and the sport coach needs to write a practice plan that works for his team. Based on my coaching eye and the information available to me, if we have a high-demand practice close to competition, I'll look to make the next training exposure lower in intensity.
 
 Another area I need to improve is simplifying what I put into each session.
 
