@@ -145,22 +145,22 @@ My priorities include:
 
 **Absolute Strength**
 
-- Full-ROM heavy squats.
-- Split squat variations.
-- Deadlift variations.
+- Full-ROM heavy squats
+- Split squat/Lunge variations
+- Deadlift variations
 
 **Eccentric Hamstring Loading**
 
-- RDL variations.
-- Single-leg knee-dominant hamstring variations.
-- Glute-ham raises.
+- RDL variations
+- Single-leg knee-dominant hamstring variations
+- Glute-ham raises
 
 **High-Intensity Plyometrics and Landing Demands**
 
-- Depth drops.
-- Forward bounding variations.
-- Vertical jumps.
-- Broad jumps.
+- Depth drops
+- Forward bounding variations
+- Vertical jumps
+- Broad jumps
 
 The idea is to get our most demanding work done furthest away from competition. This gives us more time to recover while still allowing us to prioritize the qualities we want to develop.
 
@@ -175,16 +175,16 @@ My priorities include:
 **Olympic Movements**
 
 - Clean pulls.
-- Olympic lift complexes.
-- Faster snatch variations.
-- Push press or jerk variations.
-- Trap bar jump variations.
+- Olympic lift complexes
+- Faster snatch variations
+- Push press or jerk variations
+- Trap bar jump variations
 
 **Secondary Strength**
 
-- Pin squats.
-- Pin split squats.
-- Barbell hip bridges.
+- Pin squats
+- Pin split squats
+- Barbell hip bridges
 
 Generally, I'm looking at loading these movements in the 65–80% range, depending on the exercise, athlete, and intended training stimulus.
 
@@ -205,30 +205,30 @@ My priorities include:
 
 **Speed-Strength / Absolute-Speed Variations**
 
-- Medicine ball throw variations (slams, scoop tosses, rotational punches, overhead tosses).
-- DB snatch.
-- DB or landmine push press.
-- DB or landmine split jerks.
+- Medicine ball throw variations (slams, scoop tosses, rotational punches, overhead tosses)
+- DB snatch
+- DB or landmine push press
+- DB or landmine split jerks
 
 **Upper-Body Pulling**
 
-- TRX rows.
-- Cable rows.
-- DB rows (chest supported, two-point, three-point, etc.).
+- TRX rows
+- Cable rows
+- DB rows (chest supported, two-point, three-point, etc.)
 
 **Single-Joint Exercises**
 
-- Ankle stability.
-- Balance.
-- Rotator cuff or scapular-focused exercises.
-- Hip stability work.
+- Ankle stability
+- Balance
+- Rotator cuff or scapular-focused exercises
+- Hip stability work
 
 **Mobility**
 
-- Hip (90-90 variations, pigeon, hip flexor).
-- Hamstring flexibility.
-- Shoulder (T-spine, lats, scapula).
-- Ankle.
+- Hip (90-90 variations, pigeon, hip flexor)
+- Hamstring flexibility
+- Shoulder (T-spine, lats, scapula)
+- Ankle
 
 I want each athlete to walk out feeling like they are more refreshed than when they walked in. Movement is medicine; the goal is not to grill someone after they've trained and practiced two or three consecutive days in a row.
 
@@ -246,25 +246,25 @@ You'll see a lot of yielding isometrics (anywhere from 20–45 seconds), mobilit
 
 **Isometrics**
 
-- Split squats.
-- Spanish squats.
-- Hip bridges (elevated, feet elevated, or on the ground).
-- Hyperextensions.
-- TRX rows.
-- Core (anti-extension, anti-lateral flexion, anti-rotation).
+- Split squats
+- Spanish squats
+- Hip bridges (elevated, feet elevated, or on the ground)
+- Hyperextensions
+- TRX rows
+- Core (anti-extension, anti-lateral flexion, anti-rotation)
 
 **Mobility**
 
-- Similar to what was mentioned on GD-1.
-- Hurdle series.
-- Foot-walking series.
-- Mobility circuits.
+- Similar to what was mentioned on GD-1
+- Hurdle series
+- Foot-walking series
+- Mobility circuits
 
 **Static Work**
 
-- Foam rolling or lacrosse ball.
-- Static stretching or band distraction work.
-- Yoga.
+- Foam rolling or lacrosse ball
+- Static stretching or band distraction work
+- Yoga
 
 Again, I don't want to make a starter who played 30 minutes feel like they are going to get buried by another high day.
 
