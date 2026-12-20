@@ -5,7 +5,27 @@ summary: 'Finding opportunities to evolve within an established program: An open
 published: false
 ---
 
-in my career, and it got me burned.
+##### Introduction
+
+I'll be the first to say it: I'm fortunate to work at an institution that is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
+
+For someone like myself, this role has been perfect for where I am in my career. There's stability, I'm surrounded by coaches who are low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
+
+So, what happens when you want to add value to something that has been done a certain way for a long time, but you also have ideas for implementing new systems?
+
+Let's explore a dilemma facing young sports performance coaches, discuss something I've recently implemented with a Game Day Plus/Minus structure, and open up the conversation with readers.
+
+##### Proving Yourself – Speaking to the Young Sports Performance Coach
+
+It's no secret: every young sports performance coach wants to show that they know it all. Depending on your prior experience, you might have been fortunate enough to learn from incredible mentors, dive into sport science, or learn every programming strategy imaginable. You walk into your first opportunity feeling like you have it all figured out.
+
+Now, let's paint the picture.
+
+You show up to your first role, take responsibility for a team, and sit down with a sport coach to discuss your programming principles. However, they see the weight room as a place where their athletes get crushed by you. Naturally, you want to educate the coach about training and explain why your approach won't leave their athletes sore, but they still aren't convinced.
+
+You walk away frustrated and decide that you're just going to do whatever you want rather than continuing to have conversations and build a stronger relationship with the sport coach.
+
+I made that mistake early in my career, and it got me burned.
 
 > _No one cares how much you know until you show how much you actually care!_
 
