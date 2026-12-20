@@ -5,7 +5,7 @@ summary: 'Finding opportunities to evolve within an established program: An open
 published: false
 ---
 
-### Introduction
+##### Introduction
 
 I will be the first to say it, I am fortunate that the institution I currently serve is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
 
@@ -15,7 +15,7 @@ So, what happens when you want to add value to something that has been done a ce
 
 Let's explore a dilemma facing young sports performance coaches, discuss something I've recently implemented with a Game Day Plus/Minus structure, and open up the conversation with readers.
 
-### Proving Yourself – Speaking to the Young Sports Performance Coach
+##### Proving Yourself – Speaking to the Young Sports Performance Coach
 
 It is no secret: every young sports performance coach wants to show that they know it all. Depending on your prior experience, you might have been fortunate enough to learn from incredible mentors, dive into sport science, or learn every programming strategy imaginable. You walk into your first opportunity feeling like you have it all figured out.
 
@@ -27,7 +27,7 @@ You walk away frustrated and decide that you're just going to do whatever you wa
 
 I made that mistake early in my career, and it got me burned.
 
-**No one cares how much you know until you show how much you actually care!**
+> _No one cares how much you know until you show how much you actually care!_
 
 For me personally, it's important to remember that I am part of a **SUPPORT STAFF**. If you want to provide value, drop your ego, listen to what the people within the program have to say, and make decisions that benefit the program you **GET TO SERVE**.
 
@@ -35,7 +35,7 @@ No one cares whether you understand nuanced force plate metrics, believe Triphas
 
 Your ability to listen, build relationships, and understand the needs of the program matters just as much.
 
-### Servant Leadership – The Separator
+##### Servant Leadership – The Separator
 
 So, how do you earn trust?
 
@@ -53,7 +53,7 @@ I'll spell it out in this final thought: doing your job as a coach is expected. 
 
 Your knowledge, experience, and credentials might get you in the door, but how you treat people and contribute to the program will go a long way toward determining the kind of colleague and coach you become.
 
-### Recent Happenings – Evolve With Tradition
+##### Recent Happenings – Evolve With Tradition
 
 You're probably going into this section wondering: What did all of that have to do with actual sports performance?
 
@@ -65,7 +65,7 @@ For some performance coaches, that might be difficult to accept. You come into a
 
 If there's one thing I've learned from the sport coaches I've worked with, it's that respect is earned, not given. By taking care of the little things on road trips and showing that I genuinely care about the program, I feel like a good amount of trust has been established.
 
-### Identifying the Opportunity
+##### Identifying the Opportunity
 
 This year, I recognized that we were entering a stretch of games where we would lift one day and perform active recovery the next. From a performance standpoint, I was concerned about whether we were providing enough consistent training stimulus to maintain the qualities developed during the offseason, let alone continue improving throughout the season.
 
@@ -75,7 +75,7 @@ Looking back at previous years of force plate data, we tended to see our best pe
 
 By no means is that a horrific way to approach a season. There are a lot of variables that influence performance, and force plate metrics don't tell the entire story. However, the goal should be to continue developing throughout the season rather than simply hoping the work we did during the offseason carries us through March.
 
-### Finding a Solution – Modified Microdosing
+##### Finding a Solution – Modified Microdosing
 
 So, what was the solution?
 
@@ -95,11 +95,11 @@ Fortunately, when I brought the idea to the coaching staff, they were open to tr
 
 Again, it wasn't necessarily because I knew the science behind a training methodology that won them over. It was because I had taken the time to build trust.
 
-### Working Within the Constraints
+##### Working Within the Constraints
 
 That being said, not every great idea comes to fruition exactly how you envision it.
 
-One of the biggest challenges with this approach is working around NCAA-mandated days off. I can't simply ask athletes to come into the weight room on a day when they're required to be off.
+One of the biggest challenges with this approach is working around NCAA-mandated days off. I can't ask athletes to come into the weight room on a day when they're required to be off; that would be a major violation.  
 
 I quickly realized that, depending on the competition schedule, I would have anywhere from two to four opportunities to get quality training exposures.
 
@@ -117,11 +117,11 @@ I've established three non-negotiables:
 
 1. **Game Day Plus/Minus Structure:** Organize training around the competition schedule.
 2. **High-Low Considerations:** Account for the intensity and cumulative demands of training and practice.
-3. **Tier System:** Prioritize the most important movements and qualities while using secondary and accessory exercises to supplement the primary objective of the day.
+3. **Tier System:** This allows me to select movement qualities for each session. The system often operates in this framework: Total-Lower-Upper, Lower-Upper-Total, and Upper-Total-Lower. 
 
 The goal isn't to force a particular training methodology into the program. It's to use these principles as a framework for making better decisions with the opportunities we have.
 
-### Game Day Plus/Minus – Organizing the Training Week
+##### Game Day Plus/Minus – Organizing the Training Week
 
 In years past, the thought of training on consecutive days, let alone the day before a game, was a big no.
 
@@ -166,7 +166,7 @@ The idea is to get our most demanding work done furthest away from competition. 
 
 Of course, exercise selection and volume still matter. A high-volume session of any of these movements can create more fatigue than intended, so the goal isn't to simply check every box.
 
-##### Game Day -2 (GD-2): Secondary Training Exposure
+###### Game Day -2 (GD-2): Secondary Training Exposure
 
 For GD-2, I want to shift the emphasis toward secondary strength, accelerative-strength or strength-speed qualities, and movements that allow us to continue training without accumulating unnecessary fatigue.
 
@@ -197,7 +197,7 @@ The emphasis here is on maintaining a meaningful training stimulus while being m
 
 I don't want to turn GD-2 into another GD-3 session. The goal is to complement the previous exposure, not repeat it.
 
-##### Game Day -1 (GD-1): Primer and Auxiliary Work
+###### Game Day -1 (GD-1): Primer and Auxiliary Work
 
 For GD-1, the goal is to keep the overall training demand low while giving athletes an opportunity to move with intent. I'll often prioritize speed-strength or absolute-speed movements, upper-body pulling, single-joint exercises, and mobility.
 
@@ -234,7 +234,7 @@ I want each athlete to walk out feeling like they are more refreshed than when t
 
 Each daily progression should build off the others. The goal is to provide a small exposure to the qualities we want without creating additional fatigue heading into competition.
 
-##### Game Day +1 (GD+1): Stability and Recovery
+###### Game Day +1 (GD+1): Stability and Recovery
 
 Due to the constraints of our schedule, we might have to lift and practice the day after a game and prepare for another game in one to two days.
 
@@ -272,7 +272,7 @@ Yielding isometrics can provide an analgesic effect for some athletes, temporari
 
 Ultimately, the session should reflect the athlete's individual exposure and readiness. Someone who played limited minutes may need a different training stimulus than someone who logged 30-plus minutes.
 
-### Conclusion – Opening Up the Discussion
+##### Conclusion – Opening Up the Discussion
 
 I won't say this model is on point by any means. It still has plenty of gaps.
 
