@@ -2,7 +2,7 @@
 title: Evolving with Tradition - Supporting a Team
 date: 2026-12-24T10:30:00
 summary: 'Finding opportunities to evolve within an established program: An open conversation about Game Day Plus/Minus structures.'
-published: false
+published: true
 ---
 
 ##### Introduction
