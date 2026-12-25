@@ -61,7 +61,7 @@ You're probably going into this section wondering: What did all of that have to 
 
 One of the programs I serve has experienced considerable success over the last decade. Think about the 2015–2022 Golden State Warriors. They had an established identity, a winning culture, and a history of success. The program I currently work with has experienced a similar level of sustained success within its own environment, winning multiple conference championships and earning NCAA tournament appearances.
 
-When I started working with them, it was clear that my job was to respect and follow those traditions. The easiest approach would have been to maintain the existing structure because it had clearly contributed to the program's success.
+When I started working with them, it was clear that my job was to respect and follow those traditions. The easiest approach is to maintain the existing structure because it had clearly contributed to the program's success.
 
 For some performance coaches, that might be difficult to accept. You come into a new environment with ideas, philosophies, and strategies you want to implement. But for me, I understood that earning trust first would pay off down the road.
 
