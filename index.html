@@ -96,7 +96,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .wm-h1{margin:6px 0 0;line-height:0}
 .wordmark{display:block;width:100%;max-width:600px;height:auto;overflow:visible}
 .wordmark .wm-t{fill:var(--ink);font:700 104px var(--display);letter-spacing:0}
-.wm-l{fill:none;stroke:var(--orange);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.wm-l{fill:none;stroke:var(--orange);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:6}
 .foot-mark{margin-bottom:14px}
 .email-line{margin:16px 0 0;font:500 1.15rem var(--mono)}
 .email-line a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--orange)}
@@ -174,7 +174,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .about-side{position:sticky;top:96px;display:grid;gap:14px}
 .about-side h2{margin-bottom:0}
 .pull-curve{width:150px;height:auto;display:block}
-.pull-curve path{fill:none;stroke:var(--orange);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.pull-curve path{fill:none;stroke:var(--orange);stroke-width:5;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:6}
 .pull{margin:0;font:600 clamp(1.6rem,2.6vw,2.1rem)/1.15 var(--display);color:var(--ink);text-wrap:balance;max-width:14ch}
 .about-body p{margin:0 0 18px;font-size:1.04rem;line-height:1.75}
 .about-body p:first-child::first-line{font-weight:600}
@@ -352,7 +352,7 @@ footer .fine{font-size:.82rem;color:var(--muted);margin-top:24px}
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow">Strength &amp; Conditioning · Sports Performance</div>
-      <h1 class="wm-h1"><svg class="wordmark" viewBox="0 0 640 180" role="img" aria-label="Justin Huynh"><text class="wm-t" x="20" y="120" font-size="104" textLength="250" lengthAdjust="spacingAndGlyphs">JUSTIN</text><text class="wm-t" x="370" y="120" font-size="104" textLength="250" lengthAdjust="spacingAndGlyphs">HUYNH</text><path class="wm-l" d="M20 152 H266 C276 152 278 164 286 164 C294 164 296 156 299 148 C306 110 312 30 325 30 C339 30 345 94 349 118 C352 136 338 142 336 131 C334 121 347 118 356 132 C361 144 366 152 378 152 H620"/><path class="wm-star" d="M348 7 L351.8 12.2 L357 16 L351.8 19.8 L348 25 L344.2 19.8 L339 16 L344.2 12.2 Z"/></svg></h1>
+      <h1 class="wm-h1"><svg class="wordmark" viewBox="0 0 640 180" role="img" aria-label="Justin Huynh"><text class="wm-t" x="20" y="120" font-size="104" textLength="250" lengthAdjust="spacingAndGlyphs">JUSTIN</text><text class="wm-t" x="370" y="120" font-size="104" textLength="250" lengthAdjust="spacingAndGlyphs">HUYNH</text><path class="wm-l" d="M20 152 H274 L312 24 L334 98 L354 64 M374 152 C394 141 414 141 434 152 S474 163 494 152 S534 141 554 152 S600 160 620 152"/><path class="wm-star" d="M363.0 36.0 L366.5 43.5 L374.0 47.0 L366.5 50.5 L363.0 58.0 L359.5 50.5 L352.0 47.0 L359.5 43.5 Z"/></svg></h1>
       <div class="role">Assistant Director of Olympic Sports Performance <span class="sep">|</span> <span style="white-space:nowrap">Boise State University</span></div>
       <p class="tagline">Developing better athletes. Building confident, independent performers.</p>
       <p class="prose">I believe every athlete has another level of potential to pursue. My role as a coach is to help them find it through purposeful training, individualized coaching, and an environment built on trust, accountability, and ownership.</p>
@@ -406,7 +406,7 @@ footer .fine{font-size:.82rem;color:var(--muted);margin-top:24px}
   <div class="wrap about-grid">
     <div class="about-side">
       <h2>About me</h2>
-      <svg class="pull-curve" viewBox="0 0 240 70" aria-hidden="true" focusable="false"><path d="M4 56 H84 C92 56 94 64 100 64 C106 64 108 58 110 52 C115 32 120 12 130 12 C141 12 146 36 149 46 C151 56 141 60 140 52 C139 44 148 42 154 50 C158 55 162 56 170 56 H236"/><path class="wm-star" style="stroke:none;fill:#f5b21a" d="M152 0 L154.3 4.7 L159 7 L154.3 9.3 L152 14 L149.7 9.3 L145 7 L149.7 4.7 Z"/></svg>
+      <svg class="pull-curve" viewBox="0 0 240 70" aria-hidden="true" focusable="false"><path d="M4 56 H98 L118 8 L130 42 L144 24 M154 56 C166 49 178 49 190 56 S214 63 236 56"/><path class="wm-star" style="stroke:none;fill:#f5b21a" d="M150.0 7.5 L152.4 12.6 L157.5 15.0 L152.4 17.4 L150.0 22.5 L147.6 17.4 L142.5 15.0 L147.6 12.6 Z"/></svg>
       <p class="pull">How far can training take an athlete?</p>
     </div>
     <div class="prose about-body">
