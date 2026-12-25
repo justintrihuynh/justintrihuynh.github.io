@@ -16,16 +16,15 @@
 <meta name="theme-color" content="#050b16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600;1,700;1,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* Layout: a single reading column for the story, with each tool shown full-width as a live demo panel beneath its write-up. */
 :root{
-  --bg:#f4f7fb; --surface:#ffffff; --sunk:#e9eef5; --ink:#0b1426; --muted:#55627a; --line:#d5dde8;
-  --blue:#07101f; --blue-ink:#ffffff; --orange:#1672c4; --link:#0f62ab;
-  --good:#2d7d4f; --good-bg:#e0f1e7; --ok:#5f8f2a; --ok-bg:#ebf3dc;
-  --warn:#a86a10; --warn-bg:#f8ecd6; --crit:#b23a2b; --crit-bg:#f9e3df;
-  --s1:#c74440; --s1bg:#fbe5e4; --s2:#d9762f; --s2bg:#fcebdc; --s3:#a88b12; --s3bg:#f6f0d4; --s4:#4f9443; --s4bg:#e3f1df; --s5:#2a7549; --s5bg:#d6ece0;
-  --mark:#1672c4; --mark-soft:rgba(22,114,196,.12); --grid:rgba(11,20,38,.08);
+  --bg:#050b16; --surface:#0b1525; --sunk:#08111f; --ink:#e8eef7; --muted:#93a1b8; --line:#1c2a40;
+  --blue:#0d1d35; --blue-ink:#ffffff; --orange:#38b6f2; --link:#6ac8f6;
+  --good:#6cc191; --good-bg:#16301f; --ok:#a3cc6a; --ok-bg:#243016; --warn:#e3a54a; --warn-bg:#352812; --crit:#f08a7a; --crit-bg:#3a1d19;
+  --s1:#f08782; --s1bg:#3b1d1c; --s2:#f2a46c; --s2bg:#3b2817; --s3:#dcc35a; --s3bg:#35301a; --s4:#8cc87c; --s4bg:#1f3220; --s5:#6fc493; --s5bg:#173022;
+  --mark:#38b6f2; --mark-soft:rgba(56,182,242,.16); --grid:rgba(232,238,247,.08); color-scheme:dark;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
@@ -331,6 +330,38 @@ footer .fine{font-size:.82rem;color:var(--muted);margin-top:24px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .post-list{display:grid;gap:14px;margin-top:24px}.post-item{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:inherit;text-decoration:none}.post-item:hover{border-color:var(--orange)}.post-item h3{margin:6px 0 0}.post-item p{margin:6px 0 0}
+
+/* ===== Identity layer: matches the badge (navy night, electric blue, gold edge, mountains, water) ===== */
+:root{--gold:#f5b21a;--elec:#38b6f2;--elec-2:#1e8fe0;--glow:0 0 0 1px rgba(56,182,242,.35),0 8px 28px -8px rgba(30,143,224,.55)}
+body{background:radial-gradient(1100px 520px at 85% -8%,rgba(30,143,224,.20),transparent 62%),radial-gradient(700px 420px at -10% 40%,rgba(30,143,224,.08),transparent 60%),var(--bg);background-attachment:fixed}
+body::before{background:#050b16}
+.topnav{background:rgba(5,11,22,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:0;box-shadow:0 1px 0 rgba(56,182,242,.18)}
+.topnav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--elec) 30%,var(--gold) 70%,transparent)}
+.brand{font-style:italic;font-weight:800;letter-spacing:.04em}
+.lmark{border-radius:50%;box-shadow:0 0 14px rgba(56,182,242,.45)}
+.tablinks a[aria-current="page"]{border-bottom-color:var(--gold)}
+h1,h2{font-style:italic}
+.hero{position:relative;overflow:hidden;border-bottom:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300'%3E%3Cpath d='M430 300 L610 196 L668 232 L790 112 L900 214 L968 172 L1090 250 L1200 206 L1200 300 Z' fill='%23ffffff' fill-opacity='.045'/%3E%3Cpath d='M790 112 L826 150 L806 160 L858 176 M968 172 L996 196 L980 204 L1016 214 M610 196 L632 214 L620 220' fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 262 C200 240 380 240 560 258 S900 284 1200 252' fill='none' stroke='%2338b6f2' stroke-opacity='.30' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M120 288 C320 266 520 268 700 282 S1000 300 1200 276' fill='none' stroke='%231e8fe0' stroke-opacity='.24' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center bottom/100% auto no-repeat}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--elec) 25%,var(--gold) 60%,transparent)}
+.hero>*{position:relative;z-index:1}
+.wordmark .wm-t{fill:#fff;font-style:italic;font-weight:800}
+.wm-l{stroke:var(--elec);filter:drop-shadow(0 0 6px rgba(56,182,242,.6))}
+.wm-g{filter:drop-shadow(0 0 4px rgba(245,178,26,.45))}
+.wm-star{filter:drop-shadow(0 0 6px rgba(245,178,26,.9)) drop-shadow(0 0 14px rgba(245,178,26,.5))}
+.btn{background:rgba(255,255,255,.03);border-color:rgba(56,182,242,.35);transition:transform .15s,box-shadow .15s,border-color .15s}
+.btn:hover{border-color:var(--elec);box-shadow:var(--glow);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--elec-2),var(--elec));border-color:transparent;color:#fff;box-shadow:var(--glow)}
+.btn.primary:hover{box-shadow:0 0 0 1px var(--gold),0 10px 30px -8px rgba(30,143,224,.75)}
+.facts,.principles{border-top:0;background:linear-gradient(90deg,var(--elec),var(--gold)) top/100% 2px no-repeat}
+.headshot{border-color:rgba(56,182,242,.5);box-shadow:0 0 0 3px rgba(5,11,22,1),0 0 0 4px rgba(245,178,26,.6),0 14px 36px -12px rgba(30,143,224,.6)}
+.path li.now::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 10px rgba(245,178,26,.7)}
+.path li.now .yr{color:var(--gold)}
+.frame{box-shadow:0 0 0 1px rgba(56,182,242,.12),0 18px 44px -20px rgba(0,0,0,.8)}
+.post-item:hover{border-color:var(--elec);box-shadow:var(--glow)}
+.email-line a{border-bottom-color:var(--gold)}
+footer{position:relative;background:linear-gradient(180deg,transparent,rgba(30,143,224,.07))}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--elec) 30%,var(--gold) 70%,transparent)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
