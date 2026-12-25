@@ -13,36 +13,36 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/logo-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#1b1f24">
+<meta name="theme-color" content="#050b16">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* Layout: a single reading column for the story, with each tool shown full-width as a live demo panel beneath its write-up. */
 :root{
-  --bg:#f5f6f7; --surface:#ffffff; --sunk:#eceef0; --ink:#1b1f24; --muted:#5b636c; --line:#d9dde1;
-  --blue:#23282e; --blue-ink:#ffffff; --orange:#46627e; --link:#3d5873;
+  --bg:#f4f7fb; --surface:#ffffff; --sunk:#e9eef5; --ink:#0b1426; --muted:#55627a; --line:#d5dde8;
+  --blue:#07101f; --blue-ink:#ffffff; --orange:#1672c4; --link:#0f62ab;
   --good:#2d7d4f; --good-bg:#e0f1e7; --ok:#5f8f2a; --ok-bg:#ebf3dc;
   --warn:#a86a10; --warn-bg:#f8ecd6; --crit:#b23a2b; --crit-bg:#f9e3df;
   --s1:#c74440; --s1bg:#fbe5e4; --s2:#d9762f; --s2bg:#fcebdc; --s3:#a88b12; --s3bg:#f6f0d4; --s4:#4f9443; --s4bg:#e3f1df; --s5:#2a7549; --s5bg:#d6ece0;
-  --mark:#46627e; --mark-soft:rgba(70,98,126,.12); --grid:rgba(27,31,36,.08);
+  --mark:#1672c4; --mark-soft:rgba(22,114,196,.12); --grid:rgba(11,20,38,.08);
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --r:12px;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#121417; --surface:#1a1d21; --sunk:#15181b; --ink:#e8eaed; --muted:#9ca3ab; --line:#2e3339;
-  --blue:#2a2f35; --blue-ink:#ffffff; --orange:#9db6cf; --link:#a9c1d9;
+  --bg:#050b16; --surface:#0b1525; --sunk:#08111f; --ink:#e8eef7; --muted:#93a1b8; --line:#1c2a40;
+  --blue:#0d1d35; --blue-ink:#ffffff; --orange:#38b6f2; --link:#6ac8f6;
   --good:#6cc191; --good-bg:#16301f; --ok:#a3cc6a; --ok-bg:#243016; --warn:#e3a54a; --warn-bg:#352812; --crit:#f08a7a; --crit-bg:#3a1d19;
   --s1:#f08782; --s1bg:#3b1d1c; --s2:#f2a46c; --s2bg:#3b2817; --s3:#dcc35a; --s3bg:#35301a; --s4:#8cc87c; --s4bg:#1f3220; --s5:#6fc493; --s5bg:#173022;
-  --mark:#9db6cf; --mark-soft:rgba(157,182,207,.16); --grid:rgba(232,234,237,.08); color-scheme:dark }}
+  --mark:#38b6f2; --mark-soft:rgba(56,182,242,.16); --grid:rgba(232,238,247,.08); color-scheme:dark }}
 :root[data-theme="dark"]{
-  --bg:#121417; --surface:#1a1d21; --sunk:#15181b; --ink:#e8eaed; --muted:#9ca3ab; --line:#2e3339;
-  --blue:#2a2f35; --blue-ink:#ffffff; --orange:#9db6cf; --link:#a9c1d9;
+  --bg:#050b16; --surface:#0b1525; --sunk:#08111f; --ink:#e8eef7; --muted:#93a1b8; --line:#1c2a40;
+  --blue:#0d1d35; --blue-ink:#ffffff; --orange:#38b6f2; --link:#6ac8f6;
   --good:#6cc191; --good-bg:#16301f; --ok:#a3cc6a; --ok-bg:#243016; --warn:#e3a54a; --warn-bg:#352812; --crit:#f08a7a; --crit-bg:#3a1d19;
   --s1:#f08782; --s1bg:#3b1d1c; --s2:#f2a46c; --s2bg:#3b2817; --s3:#dcc35a; --s3bg:#35301a; --s4:#8cc87c; --s4bg:#1f3220; --s5:#6fc493; --s5bg:#173022;
-  --mark:#9db6cf; --mark-soft:rgba(157,182,207,.16); --grid:rgba(232,234,237,.08); color-scheme:dark }
+  --mark:#38b6f2; --mark-soft:rgba(56,182,242,.16); --grid:rgba(232,238,247,.08); color-scheme:dark }
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -101,9 +101,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .email-line{margin:16px 0 0;font:500 1.15rem var(--mono)}
 .email-line a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--orange)}
 .email-line a:hover{color:var(--link)}
-.hd-demo{font:500 .72rem var(--mono);letter-spacing:.12em;color:#d9a441!important;opacity:1!important}
+.hd-demo{font:500 .72rem var(--mono);letter-spacing:.12em;color:#f5b21a!important;opacity:1!important}
 .hd-note{margin:-6px 0 14px;color:var(--muted)}
-.wm-star{fill:#d9a441}
+.wm-star{fill:#f5b21a}
 .tablinks{display:flex;gap:2px;overflow-x:auto;max-width:100%}
 .tablinks a{font:500 .9rem var(--body);color:var(--muted);text-decoration:none;padding:17px 12px 15px;border-bottom:3px solid transparent;white-space:nowrap}
 .tablinks a:hover{color:var(--ink)}
@@ -160,8 +160,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hd-quads{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:12px}
 .hd-q{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:4px;align-content:start;background:var(--surface)}
 .hd-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4fd18b;margin-right:6px;vertical-align:1px}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pm-ring{stroke:#5b636c}}
-:root[data-theme="dark"] .pm-ring{stroke:#5b636c}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pm-ring{stroke:#3a4a63}}
+:root[data-theme="dark"] .pm-ring{stroke:#3a4a63}
 .about-block{border-top:0}
 .hero-grid{align-items:center}
 .hero-side{display:flex;justify-content:flex-end}
@@ -213,7 +213,7 @@ section.block > .wrap > h2{font-size:2.4rem;text-transform:uppercase;font-weight
 .app-top small{display:block;opacity:.8;font-size:.78rem}
 .app-top .nav{display:flex;gap:6px;flex-wrap:wrap}
 .app-top button{font:500 .84rem var(--body);background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 12px;cursor:pointer}
-.app-top button[aria-pressed="true"],.app-top button:hover{background:#fff;color:#23282e;border-color:#fff}
+.app-top button[aria-pressed="true"],.app-top button:hover{background:#fff;color:#07101f;border-color:#fff}
 
 .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .daynav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -406,7 +406,7 @@ footer .fine{font-size:.82rem;color:var(--muted);margin-top:24px}
   <div class="wrap about-grid">
     <div class="about-side">
       <h2>About me</h2>
-      <svg class="pull-curve" viewBox="0 0 240 70" aria-hidden="true" focusable="false"><path d="M4 56 H84 C92 56 94 64 100 64 C106 64 108 58 110 52 C115 32 120 12 130 12 C141 12 146 36 149 46 C151 56 141 60 140 52 C139 44 148 42 154 50 C158 55 162 56 170 56 H236"/><path class="wm-star" style="stroke:none;fill:#d9a441" d="M152 0 L154.3 4.7 L159 7 L154.3 9.3 L152 14 L149.7 9.3 L145 7 L149.7 4.7 Z"/></svg>
+      <svg class="pull-curve" viewBox="0 0 240 70" aria-hidden="true" focusable="false"><path d="M4 56 H84 C92 56 94 64 100 64 C106 64 108 58 110 52 C115 32 120 12 130 12 C141 12 146 36 149 46 C151 56 141 60 140 52 C139 44 148 42 154 50 C158 55 162 56 170 56 H236"/><path class="wm-star" style="stroke:none;fill:#f5b21a" d="M152 0 L154.3 4.7 L159 7 L154.3 9.3 L152 14 L149.7 9.3 L145 7 L149.7 4.7 Z"/></svg>
       <p class="pull">How far can training take an athlete?</p>
     </div>
     <div class="prose about-body">
