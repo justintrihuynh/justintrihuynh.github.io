@@ -7,6 +7,8 @@ published: false
 
 ##### Introduction
 
+Before I begin I want to wish everyone a Happy Holidays. This is a special time of the year when we get to spend time with family and loved ones. 
+
 I'll be the first to say it: I'm fortunate to work at an institution that is unique. There is an expectation that when you come here, you want to win championships. The systems that have contributed to previous success have proven to work time and time again.
 
 For someone like myself, this role has been perfect for where I am in my career. There's stability, I'm surrounded by coaches who are low maintenance (a dream!) and have outstanding knowledge of their respective sports, and professionalism is an expectation.
@@ -188,7 +190,7 @@ _Secondary Strength_
 - Pin split squats
 - Barbell hip bridges
 
-Generally, I'm looking at loading these movements in the 65–80% range, depending on the exercise, athlete, and intended training stimulus.
+Generally, I'm looking at loading these movements in the 65–80% range of an estimated 1RM, depending on the exercise, athlete, and intended training stimulus.
 
 _Larger Upper-Body Movements_
 
@@ -251,8 +253,8 @@ _Isometrics_
 - Split squats
 - Spanish squats
 - Hip bridges (elevated, feet elevated, or on the ground)
-- Hyperextensions
-- TRX rows
+- Hyperextension Iso
+- TRX Row Iso
 - Core (anti-extension, anti-lateral flexion, anti-rotation)
 
 _Mobility_
